@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitnessPro - Spor ve Sağlık</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fitness Rehberi</h1>
+        <p>Sağlıklı yaşam için kapsamlı bilgi kaynağınız</p>
+    </header>
+
+    <nav>
+     <ul>
+        <li><a href="index.html" class="active">Ana Sayfa</a></li>
+        <li><a href="egzersizler.html">Egzersiz Rehberi</a></li>
+        <li><a href="beslenme.html">Beslenme Rehberi</a></li>
+        <li><a href="ipuclari.html">Fitness İpuçları</a></li>
+        <li><a href="temeller.html">Fitness Temelleri</a></li>
+     </ul>
+    </nav>
+    <main>
+    <section id="anasayfa">
+        <h2>Fitness Dünyasına Hoş Geldiniz!</h2>
+        <p>Bu sitede <strong>bilimsel temelli fitness bilgileri</strong> bulacaksınız. Hedeflerinize ulaşmak için doğru egzersizleri ve beslenme önerilerini öğrenin.</p>
+        <p><strong>Bu sitede neler öğreneceksiniz?</strong></p>
+        <ul>
+            <li>🏋️‍♀️ Doğru egzersiz teknikleri</li>
+            <li>🥗 Sağlıklı beslenme rehberleri</li>
+            <li>💪 Kas geliştirme stratejileri</li>
+            <li>🏃‍♂️ Kardiyovasküler sağlık bilgileri</li>
+            <li>🧘‍♀️ Zihinsel sağlık ve motivasyon</li>
+        </ul>
+
+        <h3>Fitness Hedefleriniz</h3>
+        <div>
+            <label for="kuvvet">💪 Kas Kuvveti:</label>
+            <progress id="kuvvet" value="60" max="100">60%</progress>
+            <span>60/100</span> 
+        </div>
+        <div>
+            <label for="kardiyovaskuler">❤️ Kardiyovasküler:</label>
+            <progress id="kardiyovaskuler" value="45" max="100">45%</progress>
+            <span>45/100</span>
+        </div>
+        <div>
+            <label for="esneklik">🤸‍♂️ Esneklik:</label>
+            <progress id="esneklik" value="75" max="100">75%</progress>
+            <span>75/100</span>
+        </div>
+        <h3>🎚️ Hedef Belirleme</h3>
+        <div>
+            <label for="hedefKilo">Hedef Kilo:</label>
+            <input type="range" id="hedefKilo" min="40" max="120" value="70">
+            <output id="kiloOutput">70kg</output>
+        </div>
+
+        <div>
+            <label for="antrenmanSure">Günlük Antrenman Süresi:</label>
+            <input type="range" id="antrenmanSure" min="15" max="180" value="60">
+            <output id="sureOutput">60 dakika</output>
+        </div>
+    </section>
+
+    <section id="one-cikanlar">
+        <h2>Öne Çıkanlar</h2>
+        <div class="kart-konteyner">
+            <div class="kart">
+                <h3>🏋️‍♀️ Egzersiz Rehberi</h3>
+                <p>Vücut geliştirme, kardiyo ve esneklik için en etkili egzersizler ve doğru form teknikleri.</p>
+                <a href="egzersizler.html" class="kart-buton">Keşfet</a>
+            </div>
+            <div class="kart">
+                <h3>🥗 Beslenme Rehberi</h3>
+                <p>Hedeflerinize uygun, antrenman öncesi ve sonrası için ideal beslenme planları ve tarifler.</p>
+                <a href="beslenme.html" class="kart-buton">İncele</a>
+            </div>
+            <div class="kart">
+                <h3>💡 Fitness İpuçları</h3>
+                <p>Motivasyonunuzu yüksek tutacak, sık yapılan hatalardan kaçınmanızı sağlayacak pratik ipuçları.</p>
+                <a href="ipuclari.html" class="kart-buton">Öğren</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gunun-ipucu">
+        <h2>Günün İpucu</h2>
+        <blockquote class="ipucu-kutusu">
+            <p>"Su içmeyi unutmayın! Yeterli hidrasyon, performansınızı artırır, kas kramplarını önler ve genel sağlığınızı destekler. Antrenman öncesi, sırası ve sonrasında su içmek kritiktir."</p>
+            <footer>— Sağlık Uzmanı</footer>
+        </blockquote>
+    </section>
+
+    <section id="yorumlar">
+        <h2>Kullanıcılarımız Ne Diyor?</h2>
+        <div class="yorum-konteyner">
+            <div class="yorum">
+                <p>"Bu site sayesinde spora doğru bir başlangıç yaptım. Özellikle egzersiz açıklamaları çok net ve anlaşılır. Teşekkürler!"</p>
+                <cite>- Ayşe Y.</cite>
+            </div>
+            <div class="yorum">
+                <p>"Beslenme rehberi hayatımı değiştirdi. Artık ne yiyeceğimi bilerek daha bilinçli besleniyorum ve sonuçları harika."</p>
+                <cite>- Mehmet K.</cite>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FitnessRehberi. Tüm hakları saklıdır.</p>
+        <p>Sağlıklı yaşam için doğru adres!</p>
+    </footer>
+    <script src="slider-gradient.js"></script>
+</body>
+</html>
